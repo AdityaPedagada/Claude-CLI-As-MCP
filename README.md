@@ -1,9 +1,9 @@
 # remote-code-bridge
 
-Connects Claude Duet (or any cloud Claude Code session) to the Claude Code CLI running on your own computer.
-Claude in the cloud does the thinking; the tools it calls (reading and editing files, running commands)
-run on your computer through `claude mcp serve`. The address and auth key come from environment variables,
-so nothing secret is stored in the plugin.
+Turns the Claude Code CLI on your own computer into a remote MCP server, and connects a Claude Code
+client to it. The client does the thinking; the tools it calls (reading and editing files, running commands)
+run on your computer through `claude mcp serve`. Any MCP client that speaks Streamable HTTP can use the same
+server. The address and auth key come from environment variables, so nothing secret is stored in the plugin.
 ## Environment variables
 | Variable | Required | Used as |
 |---|---|---|

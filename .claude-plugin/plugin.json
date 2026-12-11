@@ -1,7 +1,7 @@
 {
   "name": "remote-code-bridge",
   "version": "0.1.0",
-  "description": "Lets Claude Duet or a cloud Claude Code session use the Claude Code CLI on your own computer as an MCP server, so files and commands run locally.",
+  "description": "Use the Claude Code CLI on your own computer as a remote MCP server, so any MCP client can read files and run commands there.",
   "author": {
     "name": "Aditya"
   },
