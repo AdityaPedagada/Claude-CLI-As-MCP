@@ -1,0 +1,5 @@
+{
+  "name": "claude-cli-personal",
+  "version": "0.1.0",
+  "description": "Personal plugin: connects Claude Code to my own Claude CLI MCP server over HTTP."
+}

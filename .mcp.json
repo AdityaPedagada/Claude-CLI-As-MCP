@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "claude-cli": {
+      "type": "http",
+      "url": "${CLAUDE_CLI_MCP_BASE_URL}/mcp",
+      "headers": {
+        "Authorization": "${CLAUDE_CLI_MCP_AUTH:-}",
+        "X-Custom-Header": "${CLAUDE_CLI_MCP_CUSTOM_HEADER:-}"
+      }
+    }
+  }
+}
