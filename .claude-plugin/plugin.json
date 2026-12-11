@@ -1,7 +1,7 @@
 {
   "name": "remote-code-bridge",
   "version": "0.1.0",
-  "description": "Connects Claude Code to your own Claude Code MCP server (claude mcp serve over HTTP), with the address and auth key set by environment variables.",
+  "description": "Lets Claude Duet or a cloud Claude Code session use the Claude Code CLI on your own computer as an MCP server, so files and commands run locally.",
   "author": {
     "name": "Aditya"
   },
