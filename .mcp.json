@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "claude-cli": {
+    "remote-code": {
       "type": "http",
       "url": "${CLAUDE_CLI_MCP_BASE_URL}/mcp",
       "headers": {

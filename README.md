@@ -1,6 +1,6 @@
-# claude-cli-personal
+# remote-code-bridge
 
-A personal Claude Code plugin that adds one MCP server, `claude-cli`, reached over HTTP.
+A Claude Code plugin that adds one MCP server, `remote-code`, reached over HTTP.
 The address and headers come from environment variables, so nothing secret is stored in the plugin.
 
 ## Environment variables
@@ -13,15 +13,15 @@ The address and headers come from environment variables, so nothing secret is st
 To use another header name, change `X-Custom-Header` in `.mcp.json`.
 
 ## Install
-1. Unzip this folder, for example to `~/claude-plugins/claude-cli-personal`.
+1. Unzip this folder, for example to `~/claude-plugins/remote-code-bridge`.
 2. Set the variables in your shell (or in `~/.bashrc` / `~/.zshrc`):
    ```
    export CLAUDE_CLI_MCP_BASE_URL="https://textiles-else-setting-mounting.trycloudflare.com"
    export CLAUDE_CLI_MCP_AUTH="Bearer <your token>"
    export CLAUDE_CLI_MCP_CUSTOM_HEADER="<value>"
    ```
-3. Start Claude Code: `claude --plugin-dir ~/claude-plugins/claude-cli-personal`
-4. Run `/mcp` and check that `claude-cli` shows as connected and lists its tools.
+3. Start Claude Code: `claude --plugin-dir ~/claude-plugins/remote-code-bridge`
+4. Run `/mcp` and check that `remote-code` shows as connected and lists its tools.
 
 ## Start the server (on your own computer)
 
@@ -64,7 +64,7 @@ export CLAUDE_CLI_MCP_AUTH="Bearer <the key you made>"
    makes it refuse any request that doesn't carry your key.
 3. The tunnel gives port 8000 a public https address, so a client somewhere else can reach it.
 4. This plugin's `.mcp.json` points a Claude Code client at `${CLAUDE_CLI_MCP_BASE_URL}/mcp`, adding the
-   headers from your environment variables. The client then sees the remote Claude Code's tools as `claude-cli`.
+   headers from your environment variables. The client then sees the remote Claude Code's tools as `remote-code`.
 
 Flow: Claude Code (client) → plugin `.mcp.json` → https tunnel → supergateway :8000 (checks key) → `claude mcp serve` → your files.
 
@@ -77,3 +77,9 @@ A quick tunnel is public, so before you leave it running:
 ## Notes
 - A trycloudflare quick-tunnel URL changes when the tunnel restarts: just update `CLAUDE_CLI_MCP_BASE_URL`.
 - Keep tokens in environment variables, never in this folder.
+
+## Privacy
+See [PRIVACY.md](PRIVACY.md). The plugin collects and sends no data of its own.
+
+## License
+MIT, see [LICENSE](LICENSE).

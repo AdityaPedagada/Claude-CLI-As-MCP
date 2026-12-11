@@ -1,5 +1,16 @@
 {
-  "name": "claude-cli-personal",
+  "name": "remote-code-bridge",
   "version": "0.1.0",
-  "description": "Personal plugin: connects Claude Code to my own Claude CLI MCP server over HTTP."
+  "description": "Connects Claude Code to your own Claude Code MCP server (claude mcp serve over HTTP), with the address and auth key set by environment variables.",
+  "author": {
+    "name": "Aditya"
+  },
+  "license": "MIT",
+  "icon": ".claude-plugin/icon.png",
+  "keywords": [
+    "mcp",
+    "remote",
+    "claude-code",
+    "supergateway"
+  ]
 }
